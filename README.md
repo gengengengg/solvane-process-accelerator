@@ -2,6 +2,8 @@
 
 AI-gestützter Prozess-Auditor, der manuelle Abläufe analysiert und direkt den ersten n8n-Automatisierungsschritt vorschlägt.
 
+**Repo für Bewerbung bei Lippe Personal (Werkstudent KI-Automatisierung)**
+
 ## Was es macht
 1. Nimmt eine Prozessbeschreibung entgegen
 2. Identifiziert die 3 größten Zeitfresser
@@ -9,9 +11,15 @@ AI-gestützter Prozess-Auditor, der manuelle Abläufe analysiert und direkt den 
 4. Gibt einen konkreten n8n-Workflow-Vorschlag aus
 5. Schätzt den Zeitgewinn
 
+## Dateien
+- `system-prompt.txt` – fertiger System-Prompt für den AI Agent
+- `n8n-workflow-structure.md` – genaue Node-Struktur
+- `example-output.md` – Beispiel mit Recruiting-Prozess
+- `bewerbung-text.md` – fertige Texte für die Bewerbung
+
 ## Tech
 - n8n
-- OpenAI (GPT-4o)
+- OpenAI (GPT-4o) oder xAI Grok
 - AI Agent Node
 
 ## Beispiel-Input

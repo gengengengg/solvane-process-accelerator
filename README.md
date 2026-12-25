@@ -1,26 +1,17 @@
-# Solvane Process Accelerator (Recruiting Focus)
+# Solvane Process Accelerator
 
-AI-gestützter Prozess-Auditor speziell für Recruiting-Abläufe. Analysiert manuelle Prozesse und schlägt den ersten konkreten n8n-Automatisierungsschritt vor.
+Ein n8n-Prototyp, der **manuelle Recruiting-Prozesse analysiert** und einen konkreten ersten Automatisierungsschritt vorschlägt.
 
-**Gebaut für die Bewerbung als Werkstudent KI-Automatisierung bei Lippe Personal.**
+## Demo: MFA-Bewerbungen in einer fiktiven Arztpraxis
 
-## Was es macht
-1. Nimmt eine Recruiting-Prozessbeschreibung entgegen
-2. Identifiziert die 3 größten Zeitfresser
-3. Schlägt den schnellsten wirksamen Automatisierungsschritt vor
-4. Gibt einen konkreten n8n-Workflow mit konkreten Nodes aus
-5. Schätzt den Zeitgewinn
+Eine Praxis erhält Bewerbungen per E-Mail. Die Praxismanagerin überträgt Angaben von Hand und schreibt Eingangsbestätigungen. Der Prototyp analysiert diese Beschreibung und schlägt einen Ablauf vor, der die Eingabe vorbereitet, während das Team die Kontrolle behält.
 
-## Dateien
-- `system-prompt-recruiting.txt` – fertiger System-Prompt für Recruiting
-- `recruiting-examples.md` – typische Recruiting-Prozesse zum Testen
-- `n8n-workflow-structure.md` – Node-Struktur
-- `bewerbung-text.md` – fertige Texte für die Bewerbung
+- [Testfall und Beispielausgabe](example-output.md)
+- [Workflow in n8n nachbauen und testen](n8n-workflow-structure.md)
+- [Weitere Recruiting-Testfälle](recruiting-examples.md)
 
-## Tech
-- n8n
-- OpenAI (GPT-4o) oder xAI Grok
-- AI Agent Node
+**Umgesetzt:** Manuelle Prozesseingabe → KI-Analyse → Vorschlag für n8n. Der Analyzer wurde mit fiktiven Daten in n8n ausgeführt. Die Beispielausgabe hier ist eine redaktionelle Illustration und kein unveränderter Laufmitschnitt.
 
-## Warum relevant für Recruiting
-Direkt auf typische Abläufe in Personalberatung und Recruiting ausgerichtet: Bewerbungseingang, Screening, Follow-ups und Reporting.
+**Nicht umgesetzt:** E-Mail-Eingang, Airtable-Schreibzugriff und Versand. Der Prototyp bewertet keine Bewerber und trifft keine Personalentscheidungen. Die Zeitersparnis in der Demo ist eine Schätzung, kein gemessener Produktivwert.
+
+Technik: n8n, OpenAI Chat Model und Calculator.

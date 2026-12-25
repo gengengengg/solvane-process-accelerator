@@ -1,29 +1,8 @@
-# Recruiting-spezifische Beispiele für den Process Accelerator
+# Weitere Recruiting-Testfälle
 
-## Beispiel 1: Bewerbungseingang per E-Mail
-**Input:**
-Eingehende Bewerbungen kommen per E-Mail. Wir lesen sie manuell, kopieren die wichtigsten Infos in Airtable und schicken eine erste Antwort. Das dauert pro Bewerbung 8–12 Minuten.
+Alle Eingaben sind fiktiv. Keine echten Bewerberdaten, keine Bewertung von Personen und kein automatischer Versand.
 
-**Erwarteter Fokus:**
-Gmail Trigger → AI Agent (Extraktion) → Airtable → Gmail (Bestätigung)
-
-## Beispiel 2: Manuelles Screening
-**Input:**
-Wir öffnen jede Bewerbung, lesen Lebenslauf und Anschreiben und entscheiden manuell, ob der Kandidat in die engere Auswahl kommt. Das dauert 5–8 Minuten pro Bewerbung.
-
-**Erwarteter Fokus:**
-AI Agent mit strukturiertem Output (Score + Begründung) → Airtable Update → Slack/Teams Notification bei Score > X
-
-## Beispiel 3: Follow-up und Status-Updates
-**Input:**
-Nach dem ersten Gespräch schicken wir manuell Follow-up-Mails und aktualisieren den Status in der Tabelle. Das vergessen wir oft oder es dauert lange.
-
-**Erwarteter Fokus:**
-Airtable Trigger (Status-Change) → AI Agent (personalisiertes Follow-up) → Gmail
-
-## Beispiel 4: Wöchentliches Reporting
-**Input:**
-Jeden Freitag zählen wir manuell offene Stellen, Bewerbungen und Interview-Status zusammen und schreiben eine Mail an den Geschäftsführer.
-
-**Erwarteter Fokus:**
-Schedule Trigger → Airtable → AI Agent (Zusammenfassung) → Gmail / Slack
+- **Bewerbungseingang:** Angaben und Eingangsbestätigung vorbereiten. Das Team prüft und entscheidet, was gespeichert oder gesendet wird. Siehe [Demo](example-output.md).
+- **Unterlagen-Check:** Auflisten, welche angekündigten Anhänge fehlen. Keine Beurteilung von Qualifikation oder Eignung.
+- **Follow-up:** Aus einem manuell gewählten Status einen neutralen Entwurf erstellen. Das Team prüft und versendet ihn selbst.
+- **Wochenreport:** Offene Stellen, Eingänge und Gesprächstermine aus erfundenen Statistikdaten zusammenfassen. Fehlende Werte kennzeichnen, nicht ergänzen.

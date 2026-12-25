@@ -1,27 +1,30 @@
-# Beispiel-Output (Process Accelerator)
+# Demo: MFA-Bewerbungen in einer fiktiven Arztpraxis
 
-**Input:**
-Eingehende Bewerbungen kommen per E-Mail. Wir lesen sie manuell, kopieren die wichtigsten Infos in Airtable und schicken eine erste Antwort. Das dauert pro Bewerbung 8–12 Minuten.
+## Testeingabe
 
-**Output:**
+Eine fiktive Hausarztpraxis bekommt pro Woche etwa 15 Bewerbungen für MFA-Stellen per E-Mail. Die Praxismanagerin prüft die Unterlagen auf Vollständigkeit, überträgt die notwendigen Angaben in eine Bewerberliste in Airtable und schreibt eine Eingangsbestätigung. Das dauert pro Bewerbung 8–12 Minuten. Ziel sind ein vorbereiteter Eintrag und ein Antwortentwurf, die das Team prüft. Kein automatischer Versand und keine Bewerberbewertung.
 
-**1. Die 3 größten Zeitfresser**
-- Manuelles Lesen und Bewerten jeder E-Mail
-- Kopieren von Daten aus E-Mail nach Airtable
-- Individuelles Schreiben der ersten Antwort
+## Illustrative Zielausgabe
 
-**2. Schnellster wirksamer Automatisierungsschritt**
-Automatische Extraktion der Kerninfos aus der Bewerbungs-E-Mail und Anlegen eines Airtable-Eintrags + standardisierte erste Antwort.
+Diese Beispielausgabe wurde zur Dokumentation formuliert; sie ist kein unveränderter Mitschnitt eines Workflow-Laufs.
 
-**3. Konkreter n8n-Workflow-Vorschlag**
-1. Gmail Trigger (neue E-Mail im Bewerbungs-Ordner)
-2. AI Agent: Extrahiere Name, Position, Erfahrung, Kontaktdaten
-3. Airtable Node: Erstelle neuen Record
-4. Gmail Node: Sende standardisierte Eingangsbestätigung
-5. (Optional) Slack/Teams Benachrichtigung an das Team
+### 1. Die drei größten Zeitfresser
+- E-Mails öffnen und Unterlagen auf Vollständigkeit prüfen.
+- Angaben manuell in die Bewerberliste übertragen.
+- Eine ähnliche Eingangsbestätigung wiederholt verfassen.
 
-**4. Geschätzter Zeitgewinn**
-Ca. 6–9 Minuten pro Bewerbung. Bei 20 Bewerbungen/Woche = 2–3 Stunden.
+### 2. Schnellster wirksamer Automatisierungsschritt
+Angaben und Eingangsbestätigung aus einem Testtext vorbefüllen. Das spart Tippaufwand und lässt das Team fehlende oder falsche Angaben korrigieren.
 
-**5. Nächster Schritt**
-Automatische Qualifizierungs-Score auf Basis der extrahierten Daten und Routing an die richtige Person.
+### 3. Konkreter n8n-Workflow-Vorschlag
+1. Manual Trigger: Demo manuell starten.
+2. Edit Fields: erfundene Bewerbungs-Mail als Text übergeben.
+3. OpenAI Chat Model mit Basic LLM Chain: nur nötige Angaben und einen neutralen Antwortentwurf erzeugen; fehlende Werte markieren.
+4. Edit Fields: Datensatz und Antwort klar getrennt ausgeben.
+5. Team prüft die Ausgabe manuell. Für die Demo weder einen Airtable-Eintrag anlegen noch eine E-Mail verschicken.
+
+### 4. Geschätzter Zeitgewinn pro Woche
+Bei 15 Bewerbungen, heute im Mittel 10 Minuten je Bewerbung und angenommenen 2 Minuten zur Prüfung: **15 × (10 − 2) = 120 Minuten pro Woche**. Das ist eine Beispielrechnung, keine gemessene Einsparung. Einrichtungsaufwand ist nicht enthalten.
+
+### 5. Nächster sinnvoller Schritt
+Mit mehreren erfundenen E-Mails prüfen, ob fehlende Angaben als fehlend markiert werden und Entwürfe korrekt sind. Erst danach eine getrennte Testumgebung für einen freigegebenen Postfach- oder Airtable-Anschluss prüfen.

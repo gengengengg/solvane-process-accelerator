@@ -1,24 +1,9 @@
-# n8n Workflow Structure – Solvane Process Accelerator
+# Workflow in n8n nachbauen
 
-## Nodes (in order)
+1. **Manual Trigger** anlegen. Er startet den Test manuell.
+2. **Edit Fields (Set)** dahinter anschließen. Unter Manual Mapping ein String-Feld namens `prozess` anlegen und den fiktiven Testfall aus [example-output.md](example-output.md) einsetzen.
+3. **AI Agent** anschließen. Bei Source for Prompt **Define below** auswählen und den User Prompt als Expression auf `{{ $json.prozess }}` setzen. Unter Options → System Message den [Recruiting-System-Prompt](system-prompt-recruiting.txt) einsetzen.
+4. Am Anschluss **Chat Model** einen **OpenAI Chat Model**-Knoten anschließen und z. B. `gpt-4o-mini` auswählen, falls verfügbar. Eigene API-Zugangsdaten ausschließlich in n8n hinterlegen. Am Anschluss **Tool** den **Calculator** anschließen; er wird nur bei Bedarf benutzt.
+5. Mit **Execute workflow** starten. Unter **AI Agent → Output** die fünf Überschriften, konkrete n8n-Schritte, den manuellen Freigabepunkt und die Annahmen der Zeitschätzung prüfen. Vor einem neuen Lauf ggf. angepinnte Agent-Ausgaben lösen, damit kein altes Ergebnis wiederverwendet wird.
 
-1. **Manual Trigger**
-2. **Set** – Field `prozess` (String)
-3. **AI Agent**
-   - System Prompt: see `system-prompt.txt`
-   - Model: OpenAI GPT-4o or xAI Grok (whatever is available)
-4. **(Optional) Set** – Format output cleanly
-
-## How to test
-Paste this into the `prozess` field:
-
-```
-Eingehende Bewerbungen kommen per E-Mail. Wir lesen sie manuell, kopieren die wichtigsten Infos in Airtable und schicken eine erste Antwort. Das dauert pro Bewerbung 8–12 Minuten.
-```
-
-## Expected output structure
-- 3 größte Zeitfresser
-- Schnellster wirksamer Automatisierungsschritt
-- Konkreter n8n-Workflow-Vorschlag (4–6 Schritte)
-- Geschätzter Zeitgewinn pro Woche
-- Nächster sinnvoller Schritt danach
+Dieser Workflow analysiert eine Beschreibung. Er besitzt keine Gmail- oder Airtable-Verbindung und verschickt keine Nachrichten. Diese Anleitung ist kein n8n-JSON-Export.

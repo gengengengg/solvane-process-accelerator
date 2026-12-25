@@ -1,20 +1,20 @@
-# Solvane Process Accelerator
+# Solvane Process Accelerator (Recruiting Focus)
 
-AI-gestützter Prozess-Auditor, der manuelle Abläufe analysiert und direkt den ersten n8n-Automatisierungsschritt vorschlägt.
+AI-gestützter Prozess-Auditor speziell für Recruiting-Abläufe. Analysiert manuelle Prozesse und schlägt den ersten konkreten n8n-Automatisierungsschritt vor.
 
-**Repo für Bewerbung bei Lippe Personal (Werkstudent KI-Automatisierung)**
+**Gebaut für die Bewerbung als Werkstudent KI-Automatisierung bei Lippe Personal.**
 
 ## Was es macht
-1. Nimmt eine Prozessbeschreibung entgegen
+1. Nimmt eine Recruiting-Prozessbeschreibung entgegen
 2. Identifiziert die 3 größten Zeitfresser
 3. Schlägt den schnellsten wirksamen Automatisierungsschritt vor
-4. Gibt einen konkreten n8n-Workflow-Vorschlag aus
+4. Gibt einen konkreten n8n-Workflow mit konkreten Nodes aus
 5. Schätzt den Zeitgewinn
 
 ## Dateien
-- `system-prompt.txt` – fertiger System-Prompt für den AI Agent
-- `n8n-workflow-structure.md` – genaue Node-Struktur
-- `example-output.md` – Beispiel mit Recruiting-Prozess
+- `system-prompt-recruiting.txt` – fertiger System-Prompt für Recruiting
+- `recruiting-examples.md` – typische Recruiting-Prozesse zum Testen
+- `n8n-workflow-structure.md` – Node-Struktur
 - `bewerbung-text.md` – fertige Texte für die Bewerbung
 
 ## Tech
@@ -22,8 +22,5 @@ AI-gestützter Prozess-Auditor, der manuelle Abläufe analysiert und direkt den 
 - OpenAI (GPT-4o) oder xAI Grok
 - AI Agent Node
 
-## Beispiel-Input
-„Eingehende Bewerbungen kommen per E-Mail. Wir lesen sie manuell, kopieren die wichtigsten Infos in Airtable und schicken eine erste Antwort. Das dauert pro Bewerbung 8–12 Minuten.“
-
-## Warum relevant
-Direkt auf Recruiting- und Prozess-Automatisierung ausgerichtet. Zeigt unternehmerisches Denken statt nur Tool-Bedienung.
+## Warum relevant für Recruiting
+Direkt auf typische Abläufe in Personalberatung und Recruiting ausgerichtet: Bewerbungseingang, Screening, Follow-ups und Reporting.
